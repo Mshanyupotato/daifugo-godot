@@ -1,0 +1,33 @@
+# Godot-specific folders
+.godot/
+.import/
+
+# Godot cache and temporary files
+*.tmp
+*.import
+*.translation
+
+# Godot UID files (optional, editor metadata)
+*.tscn.*
+*.gd.*
+*.uid
+*.cfg
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and crash dumps
+*.log
+*.stacktrace
+
+# Build output (if applicable)
+exported/
+build/
+
+# Python virtual environments (if you ever add tooling)
+venv/
+.env/
+__pycache__/
+*.pyc

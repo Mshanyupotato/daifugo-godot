@@ -1,0 +1,44 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Daifugo Card Game"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.4")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*res://autoload/game_manager.gd"
+LocalizationManager="*res://autoload/localization_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/default_font.ttf"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://translations/text.en.translation", "res://translations/text.fr.translation", "res://translations/text.ru.translation")
+locale/translations_pot_files=PackedStringArray("res://translations/text.csv")
+locale/locale_filter_mode=1
+locale/language_filter=["en", "fr", "ru"]
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+anti_aliasing/quality/msaa_2d=2

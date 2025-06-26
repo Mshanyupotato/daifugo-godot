@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4q8x2m6y1n5v"]
+
+[ext_resource type="Script" path="res://scripts/ai_player.gd" id="1_kxn4r"]
+
+[node name="AIPlayer" type="Node"]
+script = ExtResource("1_kxn4r") 
