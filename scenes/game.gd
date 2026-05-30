@@ -350,8 +350,10 @@ func get_strategic_play(valid_plays: Array, hand: Array) -> Array:
 func show_round_end(rankings: Array) -> void:
 	# Clear previous rankings
 	for child in rankings_container.get_children():
+		rankings_container.remove_child(child)
 		child.queue_free()
 	
+
 	# Show new rankings with scores
 	for i in range(rankings.size()):
 		var player = rankings[i]
@@ -362,11 +364,14 @@ func show_round_end(rankings: Array) -> void:
 		label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		rankings_container.add_child(label)
 	
+	if game_end_title:
+		game_end_title.text = tr("ROUND_END")
 	game_end_panel.show()
 
 func show_game_end() -> void:
 	# Clear previous rankings
 	for child in rankings_container.get_children():
+		rankings_container.remove_child(child)
 		child.queue_free()
 	
 	if game_end_title:
@@ -409,6 +414,9 @@ func update_translations() -> void:
 	# Update game end panel if visible
 	if game_end_panel and game_end_panel.visible:
 		if game_end_title:
-			game_end_title.text = tr("GAME_END")
+			if GameManager.current_state == GameManager.GameState.ROUND_END:
+				game_end_title.text = tr("ROUND_END")
+			else:
+				game_end_title.text = tr("GAME_END")
 		if continue_button:
 			continue_button.text = tr("BACK_TO_MENU")

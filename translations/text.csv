@@ -1,32 +1,38 @@
-keys,en,fr,ru
-NEW_GAME,New Game,Nouvelle Partie,Новая игра
-SETTINGS,Settings,Paramètres,Настройки
-QUIT,Quit,Quitter,Выход
-LANGUAGE,Language,Langue,Язык
-DIFFICULTY,Difficulty,Difficulté,Сложность
-PLAYERS,Players,Joueurs,Игроки
-CLOSE,Close,Fermer,Закрыть
-EASY,Easy,Facile,Легко
-HARD,Hard,Difficile,Сложно
-TITLE,Daifugo,Daifugo,Дайфуго
-BACK,Back,Retour,Назад
-PLAY,Play,Jouer,Играть
-PASS,Pass,Passer,Пас
-CONTINUE,Continue,Continuer,Продолжить
-YOUR_TURN,Your turn! Make your move.,C'est votre tour! Faites votre mouvement.,Ваш ход! Сделайте свой ход.
-PLAYER,Player,Joueur,Игрок
-TURN,Turn,Tour,Ход
-PLAYED_CARDS,played {count} {cards},a joué {count} {cards},сыграл {count} {cards}
-CARD_SINGLE,card,carte,карту
-CARD_MULTIPLE,cards,cartes,карт
-PASSED,passed,a passé,пропустил
-NEW_TURN_STARTED,New turn started!,Nouveau tour commencé!,Начался новый ход!
-WAITING_FOR_TURN,Waiting for other players...,En attente des autres joueurs...,Ожидание других игроков...
-GAME_END,Game Over!,Partie Terminée!,Игра Окончена!
-BACK_TO_MENU,Back to Menu,Retour au Menu,Вернуться в Меню
-ROUND_END,Round End!,Fin de la Manche!,Конец Раунда!
-REVOLUTION,Revolution! Card order reversed!,Révolution! Ordre des cartes inversé!,Революция! Порядок карт изменён!
-CARDS_EXCHANGED,Cards Exchanged,Cartes Échangées,Карты Обменены
-SKIP_EFFECT,8 played - Skip effect! Player gets another turn.,8 joué - Effet de saut! Le joueur rejoue.,8 сыграно - Эффект пропуска! Игрок ходит снова.
-PLAY_ANY,You can play any cards!,Vous pouvez jouer n'importe quelles cartes!,Вы можете сыграть любые карты!
-MUST_MATCH_COUNT,You must play {count} {cards} or pass,Vous devez jouer {count} {cards} ou passer,Вы должны сыграть {count} {cards} или пропустить 
+keys,en,fr,ru,zh_CN
+NEW_GAME,New Game,Nouvelle Partie,Новая игра,新游戏
+SETTINGS,Settings,Paramètres,Настройки,设置
+QUIT,Quit,Quitter,Выход,退出
+LANGUAGE,Language,Langue,Язык,语言
+DIFFICULTY,Difficulty,Difficulté,Сложность,难度
+PLAYERS,Players,Joueurs,Игроки,玩家
+CLOSE,Close,Fermer,Закрыть,关闭
+EASY,Easy,Facile,Легко,简单
+HARD,Hard,Difficile,Сложно,困难
+TITLE,Daifugo,Daifugo,Дайфуго,大富豪
+BACK,Back,Retour,Назад,返回
+PLAY,Play,Jouer,Играть,出牌
+PASS,Pass,Passer,Пас,跳过
+CONTINUE,Continue,Continuer,Продолжить,继续
+YOUR_TURN,Your turn! Make your move.,C'est votre tour! Faites votre mouvement.,Ваш ход! Сделайте свой ход.,轮到你了！请出牌。
+PLAYER,Player,Joueur,Игрок,玩家
+TURN,Turn,Tour,Ход,回合
+PLAYED_CARDS,played {count} {cards},a joué {count} {cards},сыграл {count} {cards},打出了 {count} 张{cards}
+CARD_SINGLE,card,carte,карту,牌
+CARD_MULTIPLE,cards,cartes,карт,牌
+PASSED,passed,a passé,пропустил,跳过
+NEW_TURN_STARTED,New turn started!,Nouveau tour commencé!,Начался новый ход!,新回合开始！
+WAITING_FOR_TURN,Waiting for other players...,En attente des autres joueurs...,Ожидание других игроков...,等待其他玩家……
+GAME_END,Game Over!,Partie Terminée!,Игра Окончена!,游戏结束！
+BACK_TO_MENU,Back to Menu,Retour au Menu,Вернуться в Меню,返回菜单
+ROUND_END,Round End!,Fin de la Manche!,Конец Раунда!,本轮结束！
+REVOLUTION,Revolution! Card order reversed!,Révolution! Ordre des cartes inversé!,Революция! Порядок карт изменён!,革命！牌力反转！
+CARDS_EXCHANGED,Cards Exchanged,Cartes Échangées,Карты Обменены,已交换卡牌
+SKIP_EFFECT,8 played - Skip effect! Player gets another turn.,8 joué - Effet de saut! Le joueur rejoue.,8 сыграно - Эффект пропуска! Игрок ходит снова.,打出 8，触发跳过效果！玩家再次行动。
+PLAY_ANY,You can play any cards!,Vous pouvez jouer n'importe quelles cartes!,Вы можете сыграть любые карты!,你可以打出任意牌！
+MUST_MATCH_COUNT,You must play {count} {cards} or pass,Vous devez jouer {count} {cards} ou passer,Вы должны сыграть {count} {cards} или пропустить, 你必须打出 {count} 张{cards}，否则跳过
+SCORE,Score,Score,Счёт,得分
+TOTAL_SCORE,Total Score,Score total,Общий счёт,总分
+DAIFUGO,Daifugo,Daifugo,Дайфуго,大富豪
+FUGO,Fugo,Fugo,Фуго,富豪
+HINMIN,Hinmin,Hinmin,Хинмин,贫民
+DAIHINMIN,Daihinmin,Daihinmin,Дайхинмин,大贫民

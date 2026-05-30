@@ -5,7 +5,8 @@ signal language_changed(new_language: String)
 const SUPPORTED_LANGUAGES = {
 	"en": "English",
 	"fr": "Français",
-	"ru": "Русский"
+	"ru": "Русский",
+	"zh_CN": "简体中文"
 }
 
 var current_language: String = "en"
